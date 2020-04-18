@@ -2,10 +2,10 @@
   - [Contributor](#contributor)
   - [Committer](#committer)
   - [Maintainer](#maintainer)
-  - [Selection of Committers and Maintainers](selection-of-committers-and-maintainers)
-  - [Revocation of Committers/Maintainers status](revocation-of-committersmaintainers-status)
-  - [Steering Committee](steering-committee)
-- [Decision Making Process](decision-making-process)
+  - [Selection of Committers and Maintainers](#selection-of-committers-and-maintainers)
+  - [Revocation of Committers/Maintainers status](#revocation-of-committersmaintainers-status)
+  - [Steering Committee](#steering-committee)
+- [Decision Making Process](#decision-making-process)
 
 ---
 
