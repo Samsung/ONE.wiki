@@ -37,4 +37,4 @@ with open(commit_msg_filepath, "r+") as f:
 	f.write("%s\n\nONE-DCO-1.0-Signed-off-by: <Your Name> <Your Email>" % content)
 ```
 
-Please refer Git Hooks for more information.
+Please refer [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) for more information.
