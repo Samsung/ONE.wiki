@@ -22,10 +22,10 @@ You should use your real name and email address in the format below:
 
 ### How to add DCO every single commit automatically.
 
-It is easy to forget adding DCO end of every commit message. Fortunately there is a nice way to do it automatically. Once you've clone the repository into your local machine, you can add prepare commit message hook in .git/hooks directory like this:
+It is easy to forget adding DCO end of every commit message. Fortunately there is a nice way to do it automatically. Once you've cloned the repository into your local machine, you can add `prepare-commit-msg` hook in .git/hooks directory like this:
 
-```
-#!/usr/bin/env python
+```python3
+#!/usr/bin/env python3
 
 import sys
 
@@ -35,7 +35,18 @@ with open(commit_msg_filepath, "r+") as f:
 	content = f.read()
 	if "Signed-off-by:" not in content:
 		f.seek(0, 0)
-		f.write("%s\n\nONE-DCO-1.0-Signed-off-by: <Your Name> <Your Email>" % content)
+		f.write("%s\n\nONE-DCO-1.0-Signed-off-by: <Your Name> <<Your Email>>" % content)
 ```
+or, if you are a bash user:
+```bash
+#!/usr/bin/env bash
 
+COMMIT_MSG_FILE=$1
+NAME=$(git config user.name)
+EMAIL=$(git config user.email)
+
+if ! grep "Signed-off-by:" ${COMMIT_MSG_FILE}; then
+  echo -e "\n\nONE-DCO-1.0-Signed-off-by: $NAME <$EMAIL>" >> ${COMMIT_MSG_FILE}
+fi
+```
 Please refer [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) for more information.
