@@ -33,8 +33,9 @@ commit_msg_filepath = sys.argv[1]
 
 with open(commit_msg_filepath, "r+") as f:
 	content = f.read()
-	f.seek(0, 0)
-	f.write("%s\n\nONE-DCO-1.0-Signed-off-by: <Your Name> <Your Email>" % content)
+	if "Signed-off-by:" not in content:
+		f.seek(0, 0)
+		f.write("%s\n\nONE-DCO-1.0-Signed-off-by: <Your Name> <Your Email>" % content)
 ```
 
 Please refer [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) for more information.
