@@ -13,7 +13,7 @@
 
 The ONE project recognizes the following formal roles: Contributor, Committer, and Maintainer.
 
-- Assigned people
+- [[Assigned people]]
 
 ### Contributor
 
