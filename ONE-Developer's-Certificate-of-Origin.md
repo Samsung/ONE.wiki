@@ -49,4 +49,23 @@ if ! grep "Signed-off-by:" ${COMMIT_MSG_FILE}; then
   echo -e "\n\nONE-DCO-1.0-Signed-off-by: $NAME <$EMAIL>" >> ${COMMIT_MSG_FILE}
 fi
 ```
+
+### How to add `ONE-DCO-1.0-` prefix to `signed-off-by` line automatically.
+
+You may want to add `ONE-DCO-1.0-` prefix to `signed-off-by` line when you use signedoff option (`git commit -s`). You can add `prepare-commit-msg` hook in .git/hooks directory like this:
+
+```bash
+#!/usr/bin/env bash
+
+COMMIT_MSG_FILE=$1
+
+if ! grep "Signed-off-by:" ${COMMIT_MSG_FILE}; then
+  exit 0
+fi
+
+if ! grep "ONE-DCO-1.0-Signed-off-by:" ${COMMIT_MSG_FILE}; then
+  sed -i 's/Signed-off-by:/ONE-DCO-1.0-Signed-off-by:/g' ${COMMIT_MSG_FILE}
+fi
+```
+
 Please refer [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) for more information.
