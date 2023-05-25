@@ -10,4 +10,5 @@
 - Hanjoung Lee ([@wateret](https://github.com/wateret))
 - Saehie Park ([@seanshpark](https://github.com/seanshpark))
 - Alexander Efimov ([@binarman](https://github.com/binarman))
+- Hyukjin Jeong ([@ginevening](https://github.com/jinevening))
 - Sanggyu Lee ([@glistening](https://github.com/glistening))
