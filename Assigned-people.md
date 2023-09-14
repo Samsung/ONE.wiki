@@ -12,3 +12,4 @@
 - Alexander Efimov ([@binarman](https://github.com/binarman))
 - Hyukjin Jeong ([@ginevening](https://github.com/jinevening))
 - Sanggyu Lee ([@glistening](https://github.com/glistening))
+- Balyshev Artem ([@BalyshevArtem](https://github.com/BalyshevArtem))
